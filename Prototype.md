@@ -12,4 +12,12 @@ Released late 2013.
 * 1.8V max VccIO, so needs level shifters
 ## Accuracy specs
 
+# TDK Invensense [ICM-42688](https://invensense.tdk.com/products/motion-tracking/6-axis/icm-42688-p/)
+## Pros
+* Best datasheet noise statistics
+## Cons
+* Only 6DoF
+## Accuracy specs
+
+
 
