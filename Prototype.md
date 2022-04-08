@@ -5,7 +5,7 @@ Released late 2013.
 ## Cons/gotchas
 ## Accuracy Specs
 
-* TDK Invensense [ICM-20948](https://invensense.tdk.com/products/motion-tracking/9-axis/icm-20948/)
+# TDK Invensense [ICM-20948](https://invensense.tdk.com/products/motion-tracking/9-axis/icm-20948/)
 ## Pros
 ## Cons
 * Not currently available from Digikey
