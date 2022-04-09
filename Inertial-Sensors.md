@@ -1,4 +1,4 @@
-#Data Rate
+# Data Rate
 I2C is a byte-oriented protocol. It requires 8 bit-times to transmit a byte in either direction and 1 bit-time to acknowledge it in the other direction. 
 
 Each sample of an IMU 6DoF is 7 readings (6 degrees of freedom plus on-die temperature sensor). To get this message across an I2C bus requires:
