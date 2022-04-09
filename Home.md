@@ -11,7 +11,7 @@ The Wearable Rollercoasterometer consists of three parts:
 
 # Tasks
 
- * [[Prototype]] all the things -- get sensors on breakout and qwiic boards from Sparkfun as necessary. 
+ * Prototype [[All The Things]] -- get sensors on breakout and qwiic boards from Sparkfun as necessary. 
  * Characterize the [[inertial sensors]]
  * [[Survey]] in the base station at Casa del Kwan
  * Implement [[RTK]] through an IP-over-phone setup.
