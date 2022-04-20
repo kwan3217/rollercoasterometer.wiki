@@ -26,13 +26,12 @@ Regulators keep going out of production, into obsolescence. Fortunately there se
 # ESD protection diode [USBLC6-2SC6]()
 Interestingly, I think I wasn't using the part effectively anyway -- it had six legs, but the upstream and downstream signal were each attached to their own pin, then attached internally. Based on the diagram, it looks like I could do with a 4-pin part:
 
-![6-pin part with pins connected internally](https://raw.githubusercontent.com/kwan3217/rollercoasterometer/develop/doc/Old%20protection%20diode.png)
+![6-pin part with pins connected internally]https://raw.githubusercontent.com/kwan3217/rollercoasterometer/develop/doc/Old%20protection%20diode.png)
 
 Q_D+ and R_D+ are connected internally, as are Q_D- and R_D-. It's lots more convenient to have only one signal, and branch off to the protection diode. I suppose they did this the way they did (Chesterton's fence) to make the isolation path super-short, but I'm not doing it that way.
 
 Instead, we will do it like this:
 
-![6-pin part with 4 channels, 2 unused](https://raw.githubusercontent.com/kwan3217/rollercoasterometer/develop/doc/New%20protection%20diode.png)
+![6-pin part with 4 channels, 2 unused]https://raw.githubusercontent.com/kwan3217/rollercoasterometer/develop/doc/New%20protection%20diode.png)
 
-![Routing through the pads]
-(https://raw.githubusercontent.com/kwan3217/rollercoasterometer/develop/doc/Protection%20diode%20routing.png)
+![Routing through the pads](https://raw.githubusercontent.com/kwan3217/rollercoasterometer/develop/doc/Protection%20diode%20routing.png)
