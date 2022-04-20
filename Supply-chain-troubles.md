@@ -35,4 +35,4 @@ Instead, we will do it like this:
 ![6-pin part with 4 channels, 2 unused](https://raw.githubusercontent.com/kwan3217/rollercoasterometer/develop/doc/New%20protection%20diode.png)
 
 ![Routing through the pads]
-(https://raw.githubusercontent.com/kwan3217/rollercoasterometer/develop/doc/Old%20protection%20diode.png)
+(https://raw.githubusercontent.com/kwan3217/rollercoasterometer/develop/doc/Protection%20diode%20routing.png)
