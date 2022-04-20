@@ -8,3 +8,14 @@ Don't populate this part. This will mean that battery-backed RAM (BBR) of the F9
 
 Among the stuff in BBR is things like almanacs etc. I wonder if this can be saved to flash? If this is the case, then every so often (once every few minutes) we can send a command to send the current contents of BBR to flash. That way BBR retention is never needed.
 
+# [CDBURT diode](https://www.digikey.com/en/products/detail/comchip-technology/CDBURT0530LL-HF/4835669)
+This is designed to keep the backup battery from trying to power the main circuit of the F9R. It's just a Schottky diode, so there should be lots of replacements.
+
+## Mitigation
+We don't need this if we don't have the coin cell, so the same mitigations apply.
+
+# Level-shifting transistor
+The design was for an SOT-23-6. Instead, I have several [SSM6N24TU](https://www.digikey.com/en/products/detail/toshiba-semiconductor-and-storage/SSM6N24TU-LF/10380009) parts on order. Unfortunately, this is not an SOT-23-6.
+
+## Mitigation
+This part is *smaller* than an SOT-23-6, so it might improve things.
