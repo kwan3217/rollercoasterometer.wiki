@@ -36,4 +36,4 @@ So, we will do it like this:
 
 ![Routing through the pads](https://raw.githubusercontent.com/kwan3217/rollercoasterometer/develop/doc/Protection%20diode%20routing.png)
 
-The part above is described as a two-channel device, and the one below is a four-channel device (with two channels unused). The two-channel device was not in stock.
+The part above is described as a two-channel device, and the one below is a four-channel device (with two channels unused). The two-channel device was not in stock. Therefore we will use the four-channel part [USBLC6-4SC6](https://www.digikey.com/en/products/detail/stmicroelectronics/USBLC6-4SC6/725216). Other than the number of channels, these two devices are in the same series and should offer similar results.
