@@ -28,9 +28,9 @@ Interestingly, I think I wasn't using the part effectively anyway -- it had six 
 
 ![6-pin part with pins connected internally](https://raw.githubusercontent.com/kwan3217/rollercoasterometer/develop/doc/Old%20protection%20diode.png)
 
-Q_D+ and R_D+ are connected internally, as are Q_D- and R_D-. It's lots more convenient to have only one signal, and branch off to the protection diode. I suppose they did this the way they did (Chesterton's fence) to make the isolation path super-short, but I'm not doing it that way.
+Q_D+ and R_D+ are connected internally, as are Q_D- and R_D-. It's lots more convenient to have only one signal, and branch off to the protection diode. I suppose they did this the way they did (Chesterton's fence) to make the isolation path super-short. I was tempted to have a long (couple of mm) branch off to the diode, but the datasheet for the part specifically called me out on that, and said to try to route through the pad.
 
-Instead, we will do it like this:
+So, we will do it like this:
 
 ![6-pin part with 4 channels, 2 unused](https://raw.githubusercontent.com/kwan3217/rollercoasterometer/develop/doc/New%20protection%20diode.png)
 
