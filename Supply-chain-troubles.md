@@ -25,3 +25,5 @@ Regulators keep going out of production, into obsolescence. Fortunately there se
 
 # ESD protection diode [USBLC6-2SC6]()
 This isn't even the first one I am using. Interestingly, I think I wasn't using the part effectively anyway -- it had six legs, but the upstream and downstream signal were each attached to their own pin, then attached internally. Based on the diagram, it looks like I could do with a 4-pin part:
+
+![6-pin part with pins connected internally](https://raw.githubusercontent.com/kwan3217/rollercoasterometer/develop/doc/Old%20protection%20diode.png)
