@@ -15,7 +15,7 @@ This is designed to keep the backup battery from trying to power the main circui
 We don't need this if we don't have the coin cell, so the same mitigations apply.
 
 # Level-shifting transistor
-The design was for an SOT-23-6. Instead, I have several [SSM6N24TU](https://www.digikey.com/en/products/detail/toshiba-semiconductor-and-storage/SSM6N24TU-LF/10380009) parts on order. Unfortunately, this is not an SOT-23-6.
+This one went through several parts. I originally wanted an SOT-23-6, and I kinda still do, but those are in short supply. I originally got a [UM6K1NTN](https://www.digikey.com/en/products/detail/rohm-semiconductor/UM6K1NTN/650621). Instead, I have several [SSM6N24TU](https://www.digikey.com/en/products/detail/toshiba-semiconductor-and-storage/SSM6N24TU-LF/10380009) parts on order. Unfortunately, this is not an SOT-23-6.
 
 ## Mitigation
 This part is *smaller* than an SOT-23-6, so it might improve things. Officially it's a custom package, but its dimensions match that of the SC-70-6, the even-smaller-than-small outline transistor package. It is the current package used in the PCB design.
