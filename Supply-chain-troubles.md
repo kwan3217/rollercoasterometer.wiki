@@ -21,4 +21,4 @@ This one went through several parts. I originally wanted an SOT-23-6, and I kind
 This part is *smaller* than an SOT-23-6, so it might improve things. Officially it's a custom package, but its dimensions match that of the SC-70-6, the even-smaller-than-small outline transistor package. It is the current package used in the PCB design.
 
 # Regulators
-Regulators keep going out of production, into obsolescence. Fortunately there seems to be a de-facto standard. I am now using two from the same family, TCE2EF, some [3.3V](https://www.digikey.com/en/products/detail/toshiba-semiconductor-and-storage/TCR2EF33-LM-CT/4503183) and some [1.8V](https://www.digikey.com/en/products/detail/toshiba-semiconductor-and-storage/TCR2EF18-LM-CT/4503176).
+Regulators keep going out of production, into obsolescence. Fortunately there seems to be a de-facto standard. I am now using two from the same family, Toshiba TCE2EF, some [3.3V](https://www.digikey.com/en/products/detail/toshiba-semiconductor-and-storage/TCR2EF33-LM-CT/4503183) and some [1.8V](https://www.digikey.com/en/products/detail/toshiba-semiconductor-and-storage/TCR2EF18-LM-CT/4503176).
