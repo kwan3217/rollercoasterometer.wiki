@@ -18,5 +18,6 @@ The Wearable Rollercoasterometer consists of three parts:
  * Choose the [[microcontroller]]. This will be determined by my ability to interface a MicroSD card.
  * Capture the [[PPS]] input on the microcontroller.
  * [[Design]] the boards, based on the best available inertial sensors.
+ * [[Source|Supply chain troubles]] the parts
  * Print and assemble the boards
 
