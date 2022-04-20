@@ -35,3 +35,5 @@ So, we will do it like this:
 ![6-pin part with 4 channels, 2 unused](https://raw.githubusercontent.com/kwan3217/rollercoasterometer/develop/doc/New%20protection%20diode.png)
 
 ![Routing through the pads](https://raw.githubusercontent.com/kwan3217/rollercoasterometer/develop/doc/Protection%20diode%20routing.png)
+
+The part above is described as a two-channel device, and the one below is a four-channel device (with two channels unused). The two-channel device was not in stock.
