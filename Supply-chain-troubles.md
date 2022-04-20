@@ -22,3 +22,6 @@ This part is *smaller* than an SOT-23-6, so it might improve things. Officially 
 
 # Regulators
 Regulators keep going out of production, into obsolescence. Fortunately there seems to be a de-facto standard. I am now using two from the same family, Toshiba TCE2EF, some [3.3V](https://www.digikey.com/en/products/detail/toshiba-semiconductor-and-storage/TCR2EF33-LM-CT/4503183) and some [1.8V](https://www.digikey.com/en/products/detail/toshiba-semiconductor-and-storage/TCR2EF18-LM-CT/4503176).
+
+# ESD protection diode [USBLC6-2SC6]()
+This isn't even the first one I am using. Interestingly, I think I wasn't using the part effectively anyway -- it had six legs, but the upstream and downstream signal were each attached to their own pin, then attached internally. Based on the diagram, it looks like I could do with a 4-pin part:
