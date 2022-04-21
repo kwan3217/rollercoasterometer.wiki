@@ -37,3 +37,10 @@ So, we will do it like this:
 ![Routing through the pads](https://raw.githubusercontent.com/kwan3217/rollercoasterometer/develop/doc/Protection%20diode%20routing.png)
 
 The part above is described as a two-channel device, and the one below is a four-channel device (with two channels unused). The two-channel device was not in stock. Therefore we will use the four-channel part [USBLC6-4SC6](https://www.digikey.com/en/products/detail/stmicroelectronics/USBLC6-4SC6/725216). Other than the number of channels, these two devices are in the same series and should offer similar results.
+
+# Sensors
+I got most of the sensors in separate orders:
+
+* ICM-42688 from ebay
+* BMP, BMM, AK, and TLE magnetic sensors in a separate order from [Digikey](http://www.digikey.com/short/f7z3t0hb). I got 5 of each, allowing me to expend two. This order also included some of the LEDs I need.
+* ZED-F9R in a separate order from [Digikey](http://www.digikey.com/short/d48r42wq)
