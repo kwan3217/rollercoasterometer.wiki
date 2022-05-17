@@ -71,4 +71,29 @@ Pressure and temperature sensor. Doesn't do humidity.
 
 ## AK
 
+# GPS
 
+##UBlox ZED-F9R (rover)
+### Pros
+* Pseudorange etc available, so data can be post-processed
+* Inertial sensors
+* PPS output
+* Very well documented
+
+### Cons
+* Sensor fusion algorithm designed for being bolted into a vehicle, so not useful to us
+* Expensive >$250
+* Sparkfun breakout uses u.fl connector (We hateses them!)
+* Can't create RTCM messages, so not directly useful as a base station.
+
+##UBlox ZED-F9P (Base)
+### Pros
+* Pseudorange etc available, so data can be post-processed
+* PPS output
+* Very well documented
+* Uses SMA connector for active antenna
+
+### Cons
+* Inertial sensors
+* Sensor fusion algorithm designed for being bolted into a vehicle, so not useful to us
+* Expensive >$250
