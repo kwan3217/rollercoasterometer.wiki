@@ -73,7 +73,7 @@ Pressure and temperature sensor. Doesn't do humidity.
 
 # GPS
 
-##UBlox ZED-F9R (rover)
+## UBlox ZED-F9R (rover)
 ### Pros
 * Pseudorange etc available, so data can be post-processed
 * Inertial sensors
@@ -86,7 +86,7 @@ Pressure and temperature sensor. Doesn't do humidity.
 * Sparkfun breakout uses u.fl connector (We hateses them!)
 * Can't create RTCM messages, so not directly useful as a base station.
 
-##UBlox ZED-F9P (Base)
+## UBlox ZED-F9P (Base)
 ### Pros
 * Pseudorange etc available, so data can be post-processed
 * PPS output
