@@ -31,7 +31,7 @@ Released late 2013.
 
 # Pressure sensors
 
-##BME680
+## BME680
 Pressure, temperature, humidity, and "gas" sensor. First two are like the old BMP sensors. Humidity is relatively straightforward too. The "gas" sensor seems to work by heating up an internal component (to something like 300&deg;C), having it absorb/react with a gas, then measuring the resistance of the internal component. Apparently by doing this at several different temperatures and running it through a fancy host-based AI, it can measure stuff about the gas composition.
 
 ### Pros
