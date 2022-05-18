@@ -21,3 +21,10 @@ The Wearable Rollercoasterometer consists of three parts:
  * [[Source|Supply chain troubles]] the parts
  * Print and assemble the boards
 
+# Elon's [[Five Steps]]
+
+1. Make the requirements less dumb
+2. Try to delete part of the process
+3. Simplify or Optimize
+4. Accelerate cycle time
+5. Automate
