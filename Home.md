@@ -9,6 +9,14 @@ The Wearable Rollercoasterometer consists of three parts:
  * A [[Shoe]] board with only sensors
  * [[Connection]] provided by a USB 3.0 cable, with type C connectors at both ends, and with the extra signal pairs repurposed to carry I2C and other signals.
 
+## Descoped prototype
+The prototype will have the following:
+* One package, the pocket board. This will be on breadboards, packaged into a box that can be carried in a pocket. This box will not be custom, but instead repurposed from a pre-existing box.
+* Power from a portable USB battery.
+* GPS antenna is on a 5m cable anyway, so it can still ride on the shoulder. We won't get any inertial measurements from there.
+
+From this we will learn how to read all the sensors, learn that we can read all the sensors, learn how to do time scales, etc. This will collect enough data that if we incant the magic words "Kalman Filter" enough times, we will get a trajectory to magically pop out of the data.
+
 # Tasks
 
  * Prototype [[All The Things]] -- get sensors on breakout and qwiic boards from Sparkfun as necessary. 
