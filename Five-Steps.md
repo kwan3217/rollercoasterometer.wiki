@@ -1,7 +1,7 @@
 # Make the requirements less dumb
 > The requirements are definitely dumb; it does not matter who gave them to you. It’s particularly dangerous when they come from an intelligent person, as you may not question them enough. Everyone’s wrong. No matter who you are, everyone is wrong some of the time. All designs are wrong, it’s just a matter of how wrong.
 
-The maybe more politically correct way of saying this is "do a good job on your requirements first".
+The maybe more politically correct way of saying this is "do a good job on your requirements first", but that doesn't capture the full flavor of questioning all the requirements and being willing to modify them in a cycle, perhaps driven by what you learn later.
 
 I haven't even written down my requirements, so here goes. One step at making the requirements less dumb is just having them. NASA (in this case from Steve Squires) talks about levels of requirements, with Level 1 defining the mission. If you don't meet the level 1 requirements, the mission is a failure. For instance, the real level 1 requirement for EMM is to take a picture of Mars from Mars orbit. This is the starting point of everything. You can infer the existence of a spacecraft from this requirement. Since we have accomplished that, minimum mission success has been achieved. Literally everything else on the mission is "Well now that we can do that, what else can we do with our system once it's in place?" For instance, you can spend $100M to put a camera in orbit around Mars, or $110M to upgrade the camera to a science-quality instrument and carry along two other instruments. In this sense, you spend $100M for the first picture, and $10M for all the other data and results.
 
@@ -50,3 +50,4 @@ For me, this is just "stop daydreaming and do something." This is also where the
 
 One of the nice-to-have features is a "self-documenting robot" where all of the parts of the datastream are described in the datastream (subject to a small finite amount of bootstrapping). This might even include all of the design files for the robot. But notice that this is at the end of the process, after we know what we actually are self-documenting.
 
+Note that Elon says that it is a mistake to do the steps out of order. I don't think it's possible to do the steps in order, because we don't know enough about the problem to begin with in order to make non-dumb requirements. 
